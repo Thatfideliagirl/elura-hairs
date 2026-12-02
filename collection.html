@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>The Collection · Elura</title>
+<meta name="description" content="Elura. Crowning women in confidence. Luxury wigs, installation, styling and revamping. Order on WhatsApp.">
+<meta property="og:title" content="Elura · Crowning Women in Confidence">
+<meta property="og:description" content="Luxury wigs, installation, styling and revamping. Choose your crown and order on WhatsApp.">
+<meta name="theme-color" content="#2a1811">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Manrope:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="elura.css">
+</head>
+<body class="page">
+
+
+<div class="veil arrive" id="veil" aria-hidden="true"><img src="logo-mark-gold.png" alt=""><span>The Collection</span></div>
+<header class="top" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="./" aria-label="Elura home"><img class="mk" src="logo-mark-gold.png" alt=""><img class="wd" src="logo-word-light.png" alt="Elura"></a>
+    <nav class="links" aria-label="Main"><a href="collection.html" aria-current="page">Collection</a><a href="./#texture">Texture</a><a href="./#services">Services</a><a href="./#faq">FAQ</a></nav>
+    <div class="navR">
+      <a class="btn line" href="./#book" style="min-height:44px;padding:0 20px">Book now</a>
+      <button class="ib" id="bagBtn" aria-label="Open your bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cnt" id="cnt" hidden>0</span></button>
+      <button class="ib menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 9h16M4 15h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mob" id="mob" hidden aria-label="Mobile"><a href="collection.html" aria-current="page">Collection</a><a href="./#texture">Texture &amp; quality</a><a href="./#services">Services</a><a href="./#book">Book an appointment</a><a href="./#faq">FAQ</a></nav>
+</header>
+
+<main>
+<section class="cHero grain">
+  <div class="wrap">
+    <div class="crumb"><a href="./">Home</a> &nbsp;/&nbsp; The collection</div>
+    <h1>The Collection</h1>
+    <p>Every Elura unit in one place. Tap a style to choose your inches, and we confirm your order on WhatsApp.</p>
+  </div>
+</section>
+<div class="cBar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="Filter styles"></div></div></div>
+<section class="sec" style="padding-top:64px">
+  <div class="wrap">
+    <div class="cgrid" id="colGrid"></div>
+    <div class="cNote rv">
+      <div class="cNoteImg"><img src="svc-consult.jpg" alt="An Elura stylist showing hair samples to a client" loading="lazy" decoding="async"></div>
+      <div class="cNoteTxt"><div class="label">Can't decide?</div><h3>Let us help you <em>choose</em></h3><p>Tell us your face shape, your lifestyle and the look you love. We'll suggest the texture, length and colour that suits you, on a free WhatsApp chat.</p><a class="tlink dk" href="./#book">Book a free consultation <i aria-hidden="true">&rarr;</i></a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fGrid">
+      <div><img class="lg" src="logo-full-light.png" alt="Elura, Crowning Women in Confidence"></div>
+      <div><h4>Shop</h4><ul id="fShop"></ul></div>
+      <div><h4>Services</h4><ul id="fSvc"></ul></div>
+      <div><h4>Contact</h4><ul><li><a id="footWa" target="_blank" rel="noopener">WhatsApp</a></li><li><a id="footIg" target="_blank" rel="noopener">Instagram</a></li><li><a href="./#book">Book an appointment</a></li></ul></div>
+    </div>
+    <div class="fine"><span>&copy; <span id="yr"></span> Elura. All rights reserved.</span><span>Crowning women in confidence.</span></div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" target="_blank" rel="noopener" aria-label="Chat with Elura on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7z"/><path d="M9 9.5c.3 1.6 1.9 3.6 4.5 4.6l1.2-1.2 1.8.8-.4 1.6c-3.6.4-7.6-3.6-7.3-7.2l1.6-.4.8 1.8z" fill="currentColor" stroke="none"/></svg></a>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Your bag" aria-hidden="true">
+  <div class="dHead"><h3 id="dTitle">Your bag</h3><button class="ib" id="closeBag" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="stepper" id="stepper"><span data-s="bag">1 Bag</span><span>&mdash;</span><span data-s="co">2 Details</span><span>&mdash;</span><span data-s="done">3 Send</span></div>
+  <div class="dBody" id="dBody"></div>
+  <div class="dFoot" id="dFoot"></div>
+</aside>
+<div class="qv" id="qv" hidden role="dialog" aria-modal="true" aria-labelledby="qvName">
+  <div class="qvBg" id="qvBg"></div>
+  <div class="qvp" id="qvp">
+    <button class="qvX" id="qvClose" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="qvi"><img id="qvImg" alt=""></div>
+    <div class="qvd">
+      <div class="label" id="qvTex"></div>
+      <h2 id="qvName"></h2>
+      <p id="qvDesc"></p>
+      <ul class="qvDet" id="qvDet" hidden></ul>
+      <span class="price" id="qvPrice"></span>
+      <div class="qvLenL"><span>Length</span><b id="qvSel"></b></div>
+      <div id="qvLen" role="group" aria-label="Choose length"></div>
+      <div class="qvNav" id="qvNav" hidden><button type="button" id="qvPrev" aria-label="Previous style"><i aria-hidden="true">&larr;</i><span id="qvPrevName"></span></button><em id="qvCount"></em><button type="button" id="qvNext" aria-label="Next style"><span id="qvNextName"></span><i aria-hidden="true">&rarr;</i></button></div>
+      <div class="qvActs"><button class="btn dark" type="button" id="qvAdd">Add to bag</button><a class="qvNow" id="qvNow" target="_blank" rel="noopener">Or order this now on WhatsApp</a></div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="elura.js"></script>
+</body>
+</html>
